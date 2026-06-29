@@ -1,0 +1,65 @@
+NovaPay Technologies
+
+Stripe Webhook Standard Operating Procedure
+
+Step 1
+
+Create webhook endpoint.
+
+Step 2
+
+Store webhook secret inside Vault.
+
+Step 3
+
+Verify every Stripe signature before processing.
+
+Step 4
+
+Reject invalid signatures.
+
+Step 5
+
+Use Event ID for duplicate detection.
+
+Step 6
+
+Store processed webhook IDs.
+
+Step 7
+
+Retry temporary failures using exponential backoff.
+
+Retry Schedule
+
+1 minute
+
+2 minutes
+
+5 minutes
+
+15 minutes
+
+Step 8
+
+Log every webhook execution.
+
+Step 9
+
+Verify payment state synchronization.
+
+Step 10
+
+Rollback deployment if webhook success rate falls below 95%.
+
+Production Checklist
+
+Webhook Secret configured
+
+Redis running
+
+Kafka healthy
+
+Audit logging enabled
+
+Monitoring enabled

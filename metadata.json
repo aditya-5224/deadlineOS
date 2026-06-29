@@ -1,0 +1,6 @@
+{
+  "name": "DeadlineOS",
+  "description": "AI Context-to-Execution Platform that transforms scattered project knowledge into actionable execution plans and predicts delivery risks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

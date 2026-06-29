@@ -1,0 +1,53 @@
+Payment Architecture
+
+Frontend
+
+Next.js
+
+↓
+
+Payment Service
+
+↓
+
+Stripe API
+
+↓
+
+Webhook Service
+
+↓
+
+Kafka
+
+↓
+
+Payment Processor
+
+↓
+
+Redis Cache
+
+↓
+
+PostgreSQL
+
+Architecture Constraints
+
+Webhook Service runs independently.
+
+Kafka stores payment events.
+
+Redis stores idempotency keys.
+
+PostgreSQL stores payment history.
+
+Only Payment Service communicates with Stripe.
+
+Failure Strategy
+
+Retry API failures.
+
+Dead Letter Queue for failed events.
+
+Circuit Breaker for Stripe outages.

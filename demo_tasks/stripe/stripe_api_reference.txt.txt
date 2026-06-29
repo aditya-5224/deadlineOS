@@ -1,0 +1,51 @@
+Stripe Payment Integration API
+
+Endpoint
+
+POST /v1/payment_intents
+
+Required Headers
+
+Authorization
+
+Idempotency-Key
+
+Webhook Events
+
+payment_intent.created
+
+payment_intent.succeeded
+
+payment_intent.payment_failed
+
+customer.subscription.created
+
+customer.subscription.updated
+
+Validation Rules
+
+Always verify webhook signatures.
+
+Reject duplicate Event IDs.
+
+Store payment status transitions.
+
+Retry HTTP 500 responses.
+
+Rate Limits
+
+100 requests per second.
+
+Authentication
+
+Bearer Token
+
+Error Handling
+
+400 Validation Error
+
+401 Unauthorized
+
+429 Rate Limited
+
+500 Internal Error

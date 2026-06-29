@@ -1,0 +1,552 @@
+{
+  "tasks": [
+    {
+      "task_id": "demo-stripe-task",
+      "title": "Migrate Legacy Billing System to Stripe Payment Intents",
+      "description": "Modernize the legacy billing platform by migrating from Stripe Charges API to Payment Intents. Ensure webhook signature verification, PostgreSQL persistence, idempotent transaction handling, automated rollback support, and production-ready deployment validation.",
+      "deadline": "2026-07-06",
+      "status": "pending",
+      "created_at": "2026-01-01T00:00:00.000Z",
+      "is_demo": true
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "demo-doc-1",
+      "task_id": "demo-stripe-task",
+      "name": "stripe_payment_prd.txt.txt",
+      "source_type": "PRD",
+      "size": 1065,
+      "created_at": "2026-01-01T00:00:00.000Z",
+      "topic_metadata": {
+        "primaryDomain": "Payment Engineering",
+        "subdomain": "Payment Intents",
+        "businessFunction": "Webhook Processing",
+        "technologyStack": "Stripe SDK, Payment Intents API, PostgreSQL Server, Apache Kafka Broker, Redis Cache & Queue",
+        "confidence": 98,
+        "reason": "Automatically classified as Payment Intents under Payment Engineering based on actual content and keyword indicators like: stripe, payment, subscription, webhook.",
+        "matchedKeywords": [
+          "stripe",
+          "payment",
+          "subscription",
+          "webhook",
+          "intent",
+          "postgres",
+          "postgresql",
+          "sql",
+          "rollback",
+          "deployment"
+        ],
+        "domain": "Payment Engineering",
+        "tags": [
+          "Stripe",
+          "Payment",
+          "Subscription",
+          "Webhook",
+          "Intent",
+          "Postgres",
+          "Postgresql",
+          "Sql",
+          "Rollback",
+          "Deployment"
+        ],
+        "entities": [
+          "Stripe",
+          "PostgreSQL",
+          "Kafka",
+          "Redis"
+        ],
+        "technologies": [
+          "Stripe SDK",
+          "Payment Intents API",
+          "PostgreSQL Server",
+          "Apache Kafka Broker",
+          "Redis Cache & Queue"
+        ],
+        "business_area": "Webhook Processing",
+        "primary_topic": "Payment Intents"
+      },
+      "domain": "Payment Engineering",
+      "tags": [
+        "Stripe",
+        "Payment",
+        "Subscription",
+        "Webhook",
+        "Intent",
+        "Postgres",
+        "Postgresql",
+        "Sql",
+        "Rollback",
+        "Deployment"
+      ],
+      "entities": [
+        "Stripe",
+        "PostgreSQL",
+        "Kafka",
+        "Redis"
+      ],
+      "technologies": [
+        "Stripe SDK",
+        "Payment Intents API",
+        "PostgreSQL Server",
+        "Apache Kafka Broker",
+        "Redis Cache & Queue"
+      ],
+      "business_area": "Webhook Processing",
+      "primary_topic": "Payment Intents"
+    },
+    {
+      "document_id": "demo-doc-2",
+      "task_id": "demo-stripe-task",
+      "name": "stripe_webhook_sop.txt.txt",
+      "source_type": "SOP",
+      "size": 785,
+      "created_at": "2026-01-01T00:00:00.000Z",
+      "topic_metadata": {
+        "primaryDomain": "Payment Engineering",
+        "subdomain": "Webhook Processing",
+        "businessFunction": "Webhook Processing",
+        "technologyStack": "Stripe SDK, Payment Intents API, Apache Kafka Broker, Redis Cache & Queue",
+        "confidence": 98,
+        "reason": "Automatically classified as Webhook Processing under Payment Engineering based on actual content and keyword indicators like: stripe, payment, webhook, rollback.",
+        "matchedKeywords": [
+          "stripe",
+          "payment",
+          "webhook",
+          "rollback",
+          "deployment",
+          "secret",
+          "kafka",
+          "redis",
+          "failure"
+        ],
+        "domain": "Payment Engineering",
+        "tags": [
+          "Stripe",
+          "Payment",
+          "Webhook",
+          "Rollback",
+          "Deployment",
+          "Secret",
+          "Kafka",
+          "Redis",
+          "Failure"
+        ],
+        "entities": [
+          "Stripe",
+          "Kafka",
+          "Redis"
+        ],
+        "technologies": [
+          "Stripe SDK",
+          "Payment Intents API",
+          "Apache Kafka Broker",
+          "Redis Cache & Queue"
+        ],
+        "business_area": "Webhook Processing",
+        "primary_topic": "Webhook Processing"
+      },
+      "domain": "Payment Engineering",
+      "tags": [
+        "Stripe",
+        "Payment",
+        "Webhook",
+        "Rollback",
+        "Deployment",
+        "Secret",
+        "Kafka",
+        "Redis",
+        "Failure"
+      ],
+      "entities": [
+        "Stripe",
+        "Kafka",
+        "Redis"
+      ],
+      "technologies": [
+        "Stripe SDK",
+        "Payment Intents API",
+        "Apache Kafka Broker",
+        "Redis Cache & Queue"
+      ],
+      "business_area": "Webhook Processing",
+      "primary_topic": "Webhook Processing"
+    },
+    {
+      "document_id": "demo-doc-3",
+      "task_id": "demo-stripe-task",
+      "name": "jira_np102_payment_migration.txt.txt",
+      "source_type": "Jira",
+      "size": 564,
+      "created_at": "2026-01-01T00:00:00.000Z",
+      "topic_metadata": {
+        "primaryDomain": "Payment Engineering",
+        "subdomain": "Payment Intents",
+        "businessFunction": "Webhook Processing",
+        "technologyStack": "Stripe SDK, Payment Intents API",
+        "confidence": 90,
+        "reason": "Automatically classified as Payment Intents under Payment Engineering based on actual content and keyword indicators like: stripe, billing, payment, subscription.",
+        "matchedKeywords": [
+          "stripe",
+          "billing",
+          "payment",
+          "subscription",
+          "webhook",
+          "intent",
+          "migration",
+          "rollback",
+          "security",
+          "approval"
+        ],
+        "domain": "Payment Engineering",
+        "tags": [
+          "Stripe",
+          "Billing",
+          "Payment",
+          "Subscription",
+          "Webhook",
+          "Intent",
+          "Migration",
+          "Rollback",
+          "Security",
+          "Approval"
+        ],
+        "entities": [
+          "Stripe",
+          "Jira Ticket System"
+        ],
+        "technologies": [
+          "Stripe SDK",
+          "Payment Intents API"
+        ],
+        "business_area": "Webhook Processing",
+        "primary_topic": "Payment Intents"
+      },
+      "domain": "Payment Engineering",
+      "tags": [
+        "Stripe",
+        "Billing",
+        "Payment",
+        "Subscription",
+        "Webhook",
+        "Intent",
+        "Migration",
+        "Rollback",
+        "Security",
+        "Approval"
+      ],
+      "entities": [
+        "Stripe",
+        "Jira Ticket System"
+      ],
+      "technologies": [
+        "Stripe SDK",
+        "Payment Intents API"
+      ],
+      "business_area": "Webhook Processing",
+      "primary_topic": "Payment Intents"
+    },
+    {
+      "document_id": "demo-doc-4",
+      "task_id": "demo-stripe-task",
+      "name": "payment_team_email.txt.txt",
+      "source_type": "Gmail",
+      "size": 540,
+      "created_at": "2026-01-01T00:00:00.000Z",
+      "topic_metadata": {
+        "primaryDomain": "Payment Engineering",
+        "subdomain": "Webhook Processing",
+        "businessFunction": "Webhook Processing",
+        "technologyStack": "Stripe SDK, Payment Intents API",
+        "confidence": 90,
+        "reason": "Automatically classified as Webhook Processing under Payment Engineering based on actual content and keyword indicators like: stripe, payment, subscription, webhook.",
+        "matchedKeywords": [
+          "stripe",
+          "payment",
+          "subscription",
+          "webhook",
+          "migration",
+          "rollback",
+          "deployment",
+          "security",
+          "email"
+        ],
+        "domain": "Payment Engineering",
+        "tags": [
+          "Stripe",
+          "Payment",
+          "Subscription",
+          "Webhook",
+          "Migration",
+          "Rollback",
+          "Deployment",
+          "Security",
+          "Email"
+        ],
+        "entities": [
+          "Stripe"
+        ],
+        "technologies": [
+          "Stripe SDK",
+          "Payment Intents API"
+        ],
+        "business_area": "Webhook Processing",
+        "primary_topic": "Webhook Processing"
+      },
+      "domain": "Payment Engineering",
+      "tags": [
+        "Stripe",
+        "Payment",
+        "Subscription",
+        "Webhook",
+        "Migration",
+        "Rollback",
+        "Deployment",
+        "Security",
+        "Email"
+      ],
+      "entities": [
+        "Stripe"
+      ],
+      "technologies": [
+        "Stripe SDK",
+        "Payment Intents API"
+      ],
+      "business_area": "Webhook Processing",
+      "primary_topic": "Webhook Processing"
+    },
+    {
+      "document_id": "demo-doc-5",
+      "task_id": "demo-stripe-task",
+      "name": "payment_architecture.txt.txt",
+      "source_type": "Architecture",
+      "size": 532,
+      "created_at": "2026-01-01T00:00:00.000Z",
+      "topic_metadata": {
+        "primaryDomain": "Payment Engineering",
+        "subdomain": "Webhook Processing",
+        "businessFunction": "Webhook Processing",
+        "technologyStack": "Stripe SDK, Payment Intents API, PostgreSQL Server, Apache Kafka Broker, Redis Cache & Queue",
+        "confidence": 90,
+        "reason": "Automatically classified as Webhook Processing under Payment Engineering based on actual content and keyword indicators like: stripe, payment, webhook, postgres.",
+        "matchedKeywords": [
+          "stripe",
+          "payment",
+          "webhook",
+          "postgres",
+          "postgresql",
+          "sql",
+          "kafka",
+          "redis",
+          "failure"
+        ],
+        "domain": "Payment Engineering",
+        "tags": [
+          "Stripe",
+          "Payment",
+          "Webhook",
+          "Postgres",
+          "Postgresql",
+          "Sql",
+          "Kafka",
+          "Redis",
+          "Failure"
+        ],
+        "entities": [
+          "Stripe",
+          "PostgreSQL",
+          "Kafka",
+          "Redis"
+        ],
+        "technologies": [
+          "Stripe SDK",
+          "Payment Intents API",
+          "PostgreSQL Server",
+          "Apache Kafka Broker",
+          "Redis Cache & Queue"
+        ],
+        "business_area": "Webhook Processing",
+        "primary_topic": "Webhook Processing"
+      },
+      "domain": "Payment Engineering",
+      "tags": [
+        "Stripe",
+        "Payment",
+        "Webhook",
+        "Postgres",
+        "Postgresql",
+        "Sql",
+        "Kafka",
+        "Redis",
+        "Failure"
+      ],
+      "entities": [
+        "Stripe",
+        "PostgreSQL",
+        "Kafka",
+        "Redis"
+      ],
+      "technologies": [
+        "Stripe SDK",
+        "Payment Intents API",
+        "PostgreSQL Server",
+        "Apache Kafka Broker",
+        "Redis Cache & Queue"
+      ],
+      "business_area": "Webhook Processing",
+      "primary_topic": "Webhook Processing"
+    },
+    {
+      "document_id": "demo-doc-6",
+      "task_id": "demo-stripe-task",
+      "name": "stripe_api_reference.txt.txt",
+      "source_type": "API Documentation",
+      "size": 632,
+      "created_at": "2026-01-01T00:00:00.000Z",
+      "topic_metadata": {
+        "primaryDomain": "Payment Engineering",
+        "subdomain": "Payment Intents",
+        "businessFunction": "Webhook Processing",
+        "technologyStack": "Stripe SDK, Payment Intents API",
+        "confidence": 98,
+        "reason": "Automatically classified as Payment Intents under Payment Engineering based on actual content and keyword indicators like: stripe, payment, subscription, webhook.",
+        "matchedKeywords": [
+          "stripe",
+          "payment",
+          "subscription",
+          "webhook",
+          "intent"
+        ],
+        "domain": "Payment Engineering",
+        "tags": [
+          "Stripe",
+          "Payment",
+          "Subscription",
+          "Webhook",
+          "Intent"
+        ],
+        "entities": [
+          "Stripe"
+        ],
+        "technologies": [
+          "Stripe SDK",
+          "Payment Intents API"
+        ],
+        "business_area": "Webhook Processing",
+        "primary_topic": "Payment Intents"
+      },
+      "domain": "Payment Engineering",
+      "tags": [
+        "Stripe",
+        "Payment",
+        "Subscription",
+        "Webhook",
+        "Intent"
+      ],
+      "entities": [
+        "Stripe"
+      ],
+      "technologies": [
+        "Stripe SDK",
+        "Payment Intents API"
+      ],
+      "business_area": "Webhook Processing",
+      "primary_topic": "Payment Intents"
+    }
+  ],
+  "reports": [],
+  "chats": {},
+  "chunks": [
+    {
+      "chunk_id": "demo-doc-1-chunk-0",
+      "document_id": "demo-doc-1",
+      "content": "NovaPay Technologies\r\nProduct Requirements Document\r\n\r\nProject\r\nNP-102 Payment Modernization\r\n\r\nVersion\r\n2.1\r\n\r\nBusiness Goal\r\n\r\nReplace the legacy payment gateway with Stripe Payment Intents while improving payment reliability and supporting recurring subscriptions.\r\n\r\nFunctional Requirements\r\n\r\nFR-1\r\nIntegrate Stripe Payment Intents API.\r\n\r\nFR-2\r\nSupport monthly and yearly subscriptions.\r\n\r\nFR-3\r\nPersist payment lifecycle states.\r\n\r\nFR-4\r\nSupport idempotent payment creation.\r\n\r\nFR-5\r\nPrevent d",
+      "source_type": "PRD",
+      "source_name": "stripe_payment_prd.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-1-chunk-1",
+      "document_id": "demo-doc-1",
+      "content": "uplicate webhook execution.\r\n\r\nFR-6\r\nSupport automatic retry for transient failures.\r\n\r\nFR-7\r\nGenerate audit logs for every payment transition.\r\n\r\nFR-8\r\nDeployment must support rollback within five minutes.\r\n\r\nNon Functional Requirements\r\n\r\n99.95% availability\r\n\r\nSupport 1000 concurrent payment requests\r\n\r\nPayment latency below 500 milliseconds\r\n\r\nDependencies\r\n\r\nStripe Account\r\n\r\nWebhook Secret\r\n\r\nPostgreSQL\r\n\r\nRedis\r\n\r\nKafka\r\n\r\nSuccess Criteria\r\n\r\nZero duplicate payments\r\n\r\nZero payment loss",
+      "source_type": "PRD",
+      "source_name": "stripe_payment_prd.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-1-chunk-2",
+      "document_id": "demo-doc-1",
+      "content": "Successful webhook validation\r\n\r\nSuccessful rollback validation",
+      "source_type": "PRD",
+      "source_name": "stripe_payment_prd.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-2-chunk-0",
+      "document_id": "demo-doc-2",
+      "content": "NovaPay Technologies\r\n\r\nStripe Webhook Standard Operating Procedure\r\n\r\nStep 1\r\n\r\nCreate webhook endpoint.\r\n\r\nStep 2\r\n\r\nStore webhook secret inside Vault.\r\n\r\nStep 3\r\n\r\nVerify every Stripe signature before processing.\r\n\r\nStep 4\r\n\r\nReject invalid signatures.\r\n\r\nStep 5\r\n\r\nUse Event ID for duplicate detection.\r\n\r\nStep 6\r\n\r\nStore processed webhook IDs.\r\n\r\nStep 7\r\n\r\nRetry temporary failures using exponential backoff.\r\n\r\nRetry Schedule\r\n\r\n1 minute\r\n\r\n2 minutes\r\n\r\n5 minutes\r\n\r\n15 minutes\r\n\r\nStep 8\r\n\r\nLog",
+      "source_type": "SOP",
+      "source_name": "stripe_webhook_sop.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-2-chunk-1",
+      "document_id": "demo-doc-2",
+      "content": "every webhook execution.\r\n\r\nStep 9\r\n\r\nVerify payment state synchronization.\r\n\r\nStep 10\r\n\r\nRollback deployment if webhook success rate falls below 95%.\r\n\r\nProduction Checklist\r\n\r\nWebhook Secret configured\r\n\r\nRedis running\r\n\r\nKafka healthy\r\n\r\nAudit logging enabled\r\n\r\nMonitoring enabled",
+      "source_type": "SOP",
+      "source_name": "stripe_webhook_sop.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-3-chunk-0",
+      "document_id": "demo-doc-3",
+      "content": "Jira Epic\r\n\r\nNP-102\r\n\r\nTitle\r\n\r\nPayment Modernization\r\n\r\nStatus\r\n\r\nIn Progress\r\n\r\nOwner\r\n\r\nPayments Team\r\n\r\nSprint\r\n\r\n24\r\n\r\nOpen Stories\r\n\r\nNP-121\r\n\r\nImplement Payment Intents\r\n\r\nStatus\r\n\r\nIn Progress\r\n\r\nNP-122\r\n\r\nWebhook Verification\r\n\r\nStatus\r\n\r\nBlocked\r\n\r\nReason\r\n\r\nSecurity approval pending.\r\n\r\nNP-123\r\n\r\nSubscription Billing\r\n\r\nStatus\r\n\r\nTodo\r\n\r\nNP-124\r\n\r\nMonitoring Dashboard\r\n\r\nStatus\r\n\r\nTodo\r\n\r\nKnown Risks\r\n\r\nWebhook duplicates.\r\n\r\nProduction rollback.\r\n\r\nStripe API rate limits.\r\n\r\nPending",
+      "source_type": "Jira",
+      "source_name": "jira_np102_payment_migration.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-3-chunk-1",
+      "document_id": "demo-doc-3",
+      "content": "Approvals\r\n\r\nSecurity Team\r\n\r\nDevOps Team\r\n\r\nInfrastructure Team",
+      "source_type": "Jira",
+      "source_name": "jira_np102_payment_migration.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-4-chunk-0",
+      "document_id": "demo-doc-4",
+      "content": "From:\r\nSarah Patel\r\n\r\nTo:\r\nPayments Engineering\r\n\r\nSubject:\r\nImportant Changes Before Stripe Migration\r\n\r\nHi Team,\r\n\r\nFinance has requested that yearly subscriptions must be supported during the initial rollout instead of Phase 2.\r\n\r\nSecurity has also requested mandatory webhook signature verification before production deployment.\r\n\r\nInfrastructure has confirmed the Blue-Green deployment window on Saturday between 2 AM and 4 AM.\r\n\r\nPlease make sure rollback can be completed within five minutes.",
+      "source_type": "Gmail",
+      "source_name": "payment_team_email.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-4-chunk-1",
+      "document_id": "demo-doc-4",
+      "content": "Regards\r\n\r\nSarah\r\nEngineering Manager",
+      "source_type": "Gmail",
+      "source_name": "payment_team_email.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-5-chunk-0",
+      "document_id": "demo-doc-5",
+      "content": "Payment Architecture\r\n\r\nFrontend\r\n\r\nNext.js\r\n\r\n↓\r\n\r\nPayment Service\r\n\r\n↓\r\n\r\nStripe API\r\n\r\n↓\r\n\r\nWebhook Service\r\n\r\n↓\r\n\r\nKafka\r\n\r\n↓\r\n\r\nPayment Processor\r\n\r\n↓\r\n\r\nRedis Cache\r\n\r\n↓\r\n\r\nPostgreSQL\r\n\r\nArchitecture Constraints\r\n\r\nWebhook Service runs independently.\r\n\r\nKafka stores payment events.\r\n\r\nRedis stores idempotency keys.\r\n\r\nPostgreSQL stores payment history.\r\n\r\nOnly Payment Service communicates with Stripe.\r\n\r\nFailure Strategy\r\n\r\nRetry API failures.\r\n\r\nDead Letter Queue for failed events.\r\n\r\nCir",
+      "source_type": "Architecture",
+      "source_name": "payment_architecture.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-5-chunk-1",
+      "document_id": "demo-doc-5",
+      "content": "cuit Breaker for Stripe outages.",
+      "source_type": "Architecture",
+      "source_name": "payment_architecture.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-6-chunk-0",
+      "document_id": "demo-doc-6",
+      "content": "Stripe Payment Integration API\r\n\r\nEndpoint\r\n\r\nPOST /v1/payment_intents\r\n\r\nRequired Headers\r\n\r\nAuthorization\r\n\r\nIdempotency-Key\r\n\r\nWebhook Events\r\n\r\npayment_intent.created\r\n\r\npayment_intent.succeeded\r\n\r\npayment_intent.payment_failed\r\n\r\ncustomer.subscription.created\r\n\r\ncustomer.subscription.updated\r\n\r\nValidation Rules\r\n\r\nAlways verify webhook signatures.\r\n\r\nReject duplicate Event IDs.\r\n\r\nStore payment status transitions.\r\n\r\nRetry HTTP 500 responses.\r\n\r\nRate Limits\r\n\r\n100 requests per second.\r\n\r\nAu",
+      "source_type": "API Documentation",
+      "source_name": "stripe_api_reference.txt.txt"
+    },
+    {
+      "chunk_id": "demo-doc-6-chunk-1",
+      "document_id": "demo-doc-6",
+      "content": "thentication\r\n\r\nBearer Token\r\n\r\nError Handling\r\n\r\n400 Validation Error\r\n\r\n401 Unauthorized\r\n\r\n429 Rate Limited\r\n\r\n500 Internal Error",
+      "source_type": "API Documentation",
+      "source_name": "stripe_api_reference.txt.txt"
+    }
+  ]
+}

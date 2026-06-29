@@ -1,0 +1,73 @@
+Jira Epic
+
+NP-102
+
+Title
+
+Payment Modernization
+
+Status
+
+In Progress
+
+Owner
+
+Payments Team
+
+Sprint
+
+24
+
+Open Stories
+
+NP-121
+
+Implement Payment Intents
+
+Status
+
+In Progress
+
+NP-122
+
+Webhook Verification
+
+Status
+
+Blocked
+
+Reason
+
+Security approval pending.
+
+NP-123
+
+Subscription Billing
+
+Status
+
+Todo
+
+NP-124
+
+Monitoring Dashboard
+
+Status
+
+Todo
+
+Known Risks
+
+Webhook duplicates.
+
+Production rollback.
+
+Stripe API rate limits.
+
+Pending Approvals
+
+Security Team
+
+DevOps Team
+
+Infrastructure Team

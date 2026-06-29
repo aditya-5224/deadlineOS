@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+/* Custom elegant scrollbar for modern browsers */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+/* Firefox scrollbar styles */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.25) rgba(15, 23, 42, 0.4);
+}
+
+/* Scaled up typography for the Report modal to prevent tiny text and overlaps */
+#report-modal .text-\[7px\] {
+  font-size: 10px !important;
+}
+#report-modal .text-\[8px\] {
+  font-size: 11px !important;
+}
+#report-modal .text-\[8\.5px\] {
+  font-size: 11px !important;
+}
+#report-modal .text-\[9px\] {
+  font-size: 12px !important;
+}
+#report-modal .text-\[10px\] {
+  font-size: 13px !important;
+}
+#report-modal .text-\[11px\] {
+  font-size: 14px !important;
+}
+#report-modal .text-xs {
+  font-size: 13.5px !important;
+}
+#report-modal .text-sm {
+  font-size: 15px !important;
+}
+#report-modal .text-base {
+  font-size: 17px !important;
+}
+#report-modal .text-lg {
+  font-size: 19px !important;
+}
+
+/* Adjust line-heights dynamically to prevent any text overlaps when scaling font-sizes */
+#report-modal p, 
+#report-modal span, 
+#report-modal div, 
+#report-modal li {
+  line-height: 1.5 !important;
+}
+
+/* Add custom animations for modal opening */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Premium component hover and mount animations */
+#report-modal .space-y-6 > * {
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Stagger animations slightly for children inside report details */
+#modal-report-details > *:nth-child(1) { animation-delay: 0.05s; }
+#modal-report-details > *:nth-child(2) { animation-delay: 0.1s; }
+#modal-report-details > *:nth-child(3) { animation-delay: 0.15s; }
+#modal-report-details > *:nth-child(4) { animation-delay: 0.2s; }
+
+/* Perfect alignment and layout stability */
+#report-modal text,
+#report-modal svg,
+#report-modal button,
+#report-modal select {
+  vertical-align: middle;
+}
+
+/* Universal interactive lift and glow hover effects */
+button,
+select,
+.cursor-pointer,
+#report-modal [onClick],
+#report-modal button,
+#report-modal select,
+#report-modal a {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), 
+              box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), 
+              border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), 
+              background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+button:hover,
+select:hover,
+.cursor-pointer:hover,
+#report-modal [onClick]:hover,
+#report-modal button:hover,
+#report-modal select:hover,
+#report-modal a:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.3), 
+              0 0 15px 2px rgba(99, 102, 241, 0.25) !important;
+  border-color: rgba(99, 102, 241, 0.7) !important;
+}
+
+/* Specific exclusion for close/x buttons so they don't look weird when translating */
+#report-modal button.p-2.rounded-lg:hover,
+#report-modal .shrink-0 button:hover {
+  transform: scale(1.05) !important;
+}

@@ -1,0 +1,23 @@
+From:
+Sarah Patel
+
+To:
+Payments Engineering
+
+Subject:
+Important Changes Before Stripe Migration
+
+Hi Team,
+
+Finance has requested that yearly subscriptions must be supported during the initial rollout instead of Phase 2.
+
+Security has also requested mandatory webhook signature verification before production deployment.
+
+Infrastructure has confirmed the Blue-Green deployment window on Saturday between 2 AM and 4 AM.
+
+Please make sure rollback can be completed within five minutes.
+
+Regards
+
+Sarah
+Engineering Manager
